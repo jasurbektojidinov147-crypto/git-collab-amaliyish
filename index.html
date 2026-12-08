@@ -4,18 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin sayti</title>
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Admin Panel</h1>
-    <h2>Xush kelibsiz!</h2>
-    <p>Bu bizning GitHub hamkorlik loyihamiz.</p>
+    <header>
+        <div class="logo">ADMIN<span>PANEL</span></div>
+        <nav>
+            <a href="#">Bosh sahifa</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#services">Xizmatlar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+        <button class="login">Kirish</button>
+    </header>
 
-    <h3>Bizning jamoa</h3>
-    <p>Admin</p>
-    <p>Boss</p>
-    <p>User</p>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Admin Panelga <span>Xush kelibsiz!</span></h1>
+            <p>Bu yerda loyihangizni boshqarishingiz, ma'lumotlarni kuzatishingiz va jamoangiz bilan ishlashingiz mumkin.</p>
+            <a href="#services" class="btn">Boshlash</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Biz haqimizda</h2>
+        <p>Biz zamonaviy texnologiyalar yordamida qulay va foydali loyihalar yaratamiz.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Bizning xizmatlar</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>📊 Statistika</h3>
+                <p>Loyiha ma'lumotlarini kuzatish.</p>
+            </div>
+
+            <div class="card">
+                <h3>👥 Foydalanuvchilar</h3>
+                <p>Foydalanuvchilarni boshqarish.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚙️ Sozlamalar</h3>
+                <p>Sayt sozlamalarini o'zgartirish.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔒 Xavfsizlik</h3>
+                <p>Ma'lumotlarni himoya qilish.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>150+</h2>
+            <p>Foydalanuvchilar</p>
+        </div>
+        <div>
+            <h2>25+</h2>
+            <p>Loyihalar</p>
+        </div>
+        <div>
+            <h2>10+</h2>
+            <p>Jamoa a'zolari</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Biz bilan bog'laning</h2>
+        <p>Email: admin@example.com</p>
+        <p>Telefon: +998 90 123 45 67</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Admin Panel. Barcha huquqlar himoyalangan.</p>
+    </footer>
 
 </body>
 </html>
