@@ -230,3 +230,20 @@ footer {
         gap: 35px;
     }
 }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+h1 {
+    text-align: center;
+    margin: 30px;
+    color: #2563eb;
+}git add style.css
